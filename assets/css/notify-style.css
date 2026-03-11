@@ -1,0 +1,25 @@
+.notify-notification-bar {
+    text-align: center;
+    padding: 10px;
+    position: fixed;
+    width: 100%;
+    left: 0;
+    z-index: 9999;
+}
+
+.notify-notification-bar.top {
+    top: 0;
+}
+
+.notify-notification-bar.bottom {
+    bottom: 0;
+}
+
+.notify-dismiss {
+    background: none;
+    border: none;
+    color: inherit;
+    font-size: 16px;
+    margin-left: 20px;
+    cursor: pointer;
+}
