@@ -1,5 +1,9 @@
 # Notify – Notification Bar
 
+[![WordPress](https://img.shields.io/badge/WordPress-5.0%2B-21759B?style=flat-square&logo=wordpress)](https://wordpress.org/)
+[![PHP](https://img.shields.io/badge/PHP-7.4%2B-777BB4?style=flat-square&logo=php)](https://www.php.net/)
+[![License](https://img.shields.io/badge/License-GPL%20v2-blue?style=flat-square)](LICENSE)
+
 A customizable notification bar plugin for WordPress. Display dismissible notification bars at the top or bottom of your site with custom message, background, and text colors.
 
 ## Features
